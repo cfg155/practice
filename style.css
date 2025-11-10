@@ -1,0 +1,173 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+.container-fluid {
+  width: 90%;
+  margin: auto;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 75px;
+}
+
+nav > a {
+  text-decoration: none;
+  color: grey;
+  margin: 0 10px;
+}
+
+nav > a:hover {
+  color: black;
+}
+
+.button {
+  border: none;
+  border-radius: 25px;
+  padding: 10px 30px;
+  background-color: #0c363c;
+  color: white;
+  font-weight: bold;
+  font-size: 0.5em;
+}
+.button-secondary {
+  background-color: #e3ffcd;
+  color: black;
+}
+
+.button-secondary:hover {
+  background-color: #c1f0a4 !important;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: black;
+  cursor: pointer;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.hero > * {
+  margin-bottom: 20px;
+}
+
+.hero__title {
+  line-height: 3rem;
+}
+
+/* Content */
+.content {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.left-content {
+  max-width: 40%;
+}
+
+.left-content__title {
+  font-size: 2em;
+}
+
+.left-content__description {
+  color: grey;
+}
+
+.left-content > * {
+  margin-bottom: 30px;
+}
+
+/* Content Bottom */
+.content-bottom {
+  display: grid;
+  place-items: center;
+  height: 250px;
+  background-color: #0c363c;
+  color: white;
+  margin-top: 40px;
+  background-image: url("./17973908.jpg");
+  background-size: cover;
+  background-position: left center;
+  color: black;
+}
+
+.content-bottom__container {
+  text-align: center;
+}
+
+.content-bottom__container > .content-bottom__title {
+  margin-bottom: 20px;
+}
+
+/* Price Content */
+.price-content {
+  color: white;
+  background-color: black;
+  padding: 60px 0;
+}
+
+.price-content__header {
+  text-align: center;
+}
+
+.price-content__items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.price-content__item {
+  flex-grow: 1;
+  flex-shrink: 1;
+  background-color: grey;
+  border-radius: 25px;
+  padding: 25px;
+}
+
+.price-content__description {
+  margin: 20px 0 40px 0;
+}
+
+.price-content--item__description {
+  margin: 15px 0 30px 0;
+}
+
+.price-content--item__button {
+  background-color: transparent;
+  border: white solid 2px;
+  border-radius: 25px;
+  width: 100%;
+  padding: 10px 0;
+  cursor: pointer;
+}
+
+.price-content--item__price {
+  font-weight: bold;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.price-content--item__price span {
+  font-size: 0.9rem;
+}
+
+.features > h4 {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.features > ul {
+  list-style: none;
+}
